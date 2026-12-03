@@ -858,9 +858,9 @@
 
   function setMeasurePressed(v){ document.querySelectorAll('#measureSeg button').forEach(function(b){
     b.setAttribute("aria-pressed", b.getAttribute("data-v")===v?"true":"false"); }); }
-  // TotalAF/acre exists only with Adjust on, a Season-or-All window, and an acres file.
+  // TotalAF/acre exists only with Adjust on and an acres file.
   function updateMeasureAvailability(){
-    var avail = state.adjust && (state.winAll || state.winSeason) && acresLoaded();
+    var avail = state.adjust && acresLoaded();
     var btn=document.querySelector('#measureSeg [data-v="afac"]');
     if(btn) btn.style.display = avail ? "" : "none";
     if(!avail && state.measure==="afac"){ state.measure="af"; setMeasurePressed("af"); applyMeasureUI(); }

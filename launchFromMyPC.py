@@ -29,7 +29,9 @@ EXPLORER = "index.html"   # the deployed explorer filename
 class Handler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass  # keep the console quiet
-
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
 
 def main():
     os.chdir(HERE)
