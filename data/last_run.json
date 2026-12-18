@@ -1,16 +1,16 @@
 {
-  "run_utc": "2026-12-18T19:45:14Z",
+  "run_utc": "2026-12-18T23:09:16Z",
   "gauges": {
     "Nambe Dam Discharge": {
       "site": "08294210",
-      "added": 12,
-      "latest": "2026-12-18 10:15",
+      "added": 16,
+      "latest": "2026-12-18 14:15",
       "ok": true
     },
     "High Line": {
       "id": 22,
-      "added": 12,
-      "latest": "2026-12-18 12:00",
+      "added": 5,
+      "latest": "2026-12-18 14:45",
       "ok": true
     },
     "Upper Consolidated": {
@@ -129,8 +129,8 @@
     },
     "San Ildefonso": {
       "id": 41,
-      "added": 11,
-      "latest": "2026-12-18 12:11",
+      "added": 8,
+      "latest": "2026-12-18 15:15",
       "ok": true
     }
   }
