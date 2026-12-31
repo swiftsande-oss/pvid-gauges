@@ -1,22 +1,23 @@
 {
-  "run_utc": "2026-12-31T02:58:42Z",
+  "run_utc": "2026-12-31T10:40:45Z",
   "gauges": {
     "Nambe Dam Discharge": {
       "site": "08294210",
-      "added": 16,
-      "latest": "2026-12-30 18:15",
+      "added": 20,
+      "latest": "2026-12-30 23:15",
       "ok": true
     },
     "High Line": {
       "id": 22,
-      "added": 9,
-      "latest": "2026-12-30 19:00",
+      "added": 16,
+      "latest": "2026-12-31 03:13",
       "ok": true
     },
     "Upper Consolidated": {
       "id": 43,
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='meas.ose.state.nm.us', port=443): Max retries exceeded with url: /site.jsp?id=43&status=Y&type=S&dist=6&basin=NPT (Caused by NewConnectionError(\"HTTPSConnection(host='meas.ose.state.nm.us', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "added": 0,
+      "latest": "2026-12-15 12:45",
+      "ok": true
     },
     "Lower Consolidated": {
       "id": 28,
@@ -128,8 +129,8 @@
     },
     "San Ildefonso": {
       "id": 41,
-      "added": 10,
-      "latest": "2026-12-30 19:00",
+      "added": 18,
+      "latest": "2026-12-31 02:30",
       "ok": true
     }
   }
